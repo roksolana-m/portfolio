@@ -1,15 +1,15 @@
-<!-- filled by /dsf:brief — this skeleton replaces the framework README as the product's own index -->
+# Roksolana Mysan · portfolio
 
-# `[Product name]`
+The portfolio site of a UI/UX designer: real projects that show thinking, consistency and the
+ability to take work from brief to live site. Made for recruiters and hiring managers.
 
-`[One sentence: what this product is and who it is for. Filled in by /dsf:brief.]`
+**Current phase:** 2 · Discover
 
 This repo **is** the design file. Research, structure, screens, copy, visual language, the
 design system and the handoff all live here as files. No Figma required.
 
 **→ [Open the pipeline page](https://roksolana-m.github.io/portfolio/)** ([local file](./index.html)) — this is your home: current phase, every
-step and prompt to type, success criteria, and links to every viewable page. **Start here**,
-then type `/dsf:init` in Claude Code.
+step, the success criteria, and links to every viewable page.
 
 Built with [design-spec-framework](https://github.com/denysosadchyi/design-spec-framework) —
 spec-driven development for product design. Work is driven by `/dsf:*` commands in Claude
@@ -20,7 +20,10 @@ Code; the rules live in `.design/memory/constitution.md`.
 ## Brief
 
 <!-- phase 1 -->
-`[?]`
+A web portfolio, desktop first with a full mobile version, in English. It has to hook within 30
+seconds, then prove the thinking with research and animated diagrams. Launch: two cases, LM
+Accounting Services and this portfolio, by 2027-01-31. It is not a site for finding freelance
+clients. Full brief, success criteria and open `[?]` questions → `CLAUDE.md`
 
 ## Research
 

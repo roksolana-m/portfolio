@@ -103,7 +103,41 @@ phases need, plus paths. Not a retelling of the artifact.
 
 ### Brief
 <!-- phase 1 · what the product is, who it is for, platform, constraints, success criteria -->
-`[?]`
+**Roksolana Mysan** is the portfolio site of a UI/UX designer: real projects that show thinking,
+consistency and the ability to take work from brief to live site.
+
+- **Audience:** recruiters, hiring managers and people she was recommended to. They arrive from a
+  link in a CV or a referral and decide whether to write to her.
+- **Problem:** there is nowhere to see the work today. The CV and LinkedIn list skills but do not
+  show how she thinks, and there is no in-house design role on record yet.
+- **Goal:** a first UI/UX role next to a senior designer: a corporation, a team or a paid internship.
+- **Target action:** an email to her. LinkedIn is the second channel.
+- **Platform:** web, desktop as the primary screen, with a full mobile version. English; Polish and
+  Ukrainian later.
+- **Content at launch:** two cases, LM Accounting Services (all design work hers) and this portfolio
+  itself. Others are added when finished.
+- **Requirement, 30 seconds:** the site must hook within the first 30 seconds.
+- **Requirement, evidence:** many diagrams and research visuals, animated. The hook comes first and
+  the depth sits below it. Diagrams are planned in phases 3–4 and animated in phase 9.
+- **Constraints:** live by 2027-01-31, with one case if two do not fit. No domain yet, so it starts on
+  a free address. The repo is public: private sources stay in the ignored `CV/` and `materials/`.
+- **Out of scope for v1:** CV file and phone number on the site, "coming soon" cards, blog, other languages.
+- **Not this:** a site for finding freelance clients.
+- **Taste (teaser), likes:** adhamdannaway.com, davidbornfriend.com, lolajiang.com. Anti-references
+  are recorded in the private `materials/taste-private.md`.
+
+**Success criteria**
+
+- `[?]` Hypothesis: within three months of launch an employer brings up a case unprompted, in an email
+  or interview, at least once. Checked in the owner's application log.
+- `[?]` Counter-signal, hypothesis: 30 applications with the link and no invitation. 30 is provisional.
+
+**Open questions**
+
+- `[?]` Hypothesis: hiring people read cases on desktop but often open the link on a phone first.
+  Phase 2 checks it.
+- `[?]` Hypothesis: the first 30 seconds decide whether a case gets opened. Phase 2 checks what
+  visitors look at first.
 
 ### Research
 <!-- phase 2 · chosen interaction pattern · the three MVP mechanics · benchmark dimension · top three open questions · paths to research/ -->

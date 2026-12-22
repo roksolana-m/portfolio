@@ -47,3 +47,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** nothing
 **Option:** n/a
 **Propagated:** `.design/checklists/results/phase-0.md`, `index.html`, tag `phase-0-init`
+
+## 2026-12-22 · gate
+
+**Decided:** brief approval: "ок, додай що сайт має чіпляти в перші 30секунд. потрібно беде додати багато діаграм і досліджень, анімованих"
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `CLAUDE.md`, `README.md`, `index.html`
