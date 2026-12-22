@@ -117,3 +117,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** nothing
 **Option:** n/a
 **Propagated:** `.design/checklists/results/phase-2.md`, `index.html`, tag `phase-2-discover`
+
+## 2026-12-22 · change-request
+
+**Decided:** country only, no city on the site: "місто не пишу, лише країна"
+**Contradicts:** `people/jtbd.md`, matrix row 1: "first screen with title, skills, city, work format"
+**Option:** spec-update
+**Propagated:** `people/jtbd.md`, `people/personas.md`, `people/personas.html`, `ia/sitemap.md`

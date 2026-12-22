@@ -50,7 +50,7 @@ Importance is 1–3 with its source. `[?]` means not known.
 | Job | Scanner (primary) | Messenger | Checker | FEATURE — what closes this job | COMPETITORS — already closed? |
 |---|---|---|---|---|---|
 | Main: does she think the way we need | 3 · UXF, 64% | 2 · CRS, 13 | 3 · UXF, Step 5 | layered cases plus a clear first screen | partly: strong thinking, slow to reach; R, Case pages |
-| 1: match at a glance | 3 · UXF, 73% open the closest project | 3 · CRS, 12 | 1 · already chosen, UXF, Step 5 | first screen with title, skills, city, work format | partly: role stated by all, wanted work stated by two (Shelby Kho, Chofi Chang); R, `screens/` |
+| 1: match at a glance | 3 · UXF, 73% open the closest project | 3 · CRS, 12 | 1 · already chosen, UXF, Step 5 | first screen with title, skills, country, work format | partly: role stated by all, wanted work stated by two (Shelby Kho, Chofi Chang); R, `screens/` |
 | 2: decisions without reading | 3 · UXF, 64% | `[?]` · not a designer, NNG | 2 · UXF, Step 3 | decision blocks, headings as decisions, diagrams | mostly no: one of six cases does it, Chofi Chang; R, Case pages |
 | 3: what stands behind it, what was hers | 2 · UXF, Step 3 | `[?]` | 3 · UXF, Step 5 | evidence layer, role line, rejected options | partly: role shown, rejected options rare; R, Benchmark |
 | 4: judge it on the spot | 3 · UXF, 5 of 8 | `[?]` | `[?]` | equal phone version, readable first screen | mostly yes: six of eight; R, First screen |

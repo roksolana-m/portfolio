@@ -72,7 +72,7 @@ Sources used below:
 
 ## What this already means for the site
 
-- The first screen carries the job title, key skills, location and work format in plain words.
+- The first screen carries the job title, key skills, country and work format in plain words.
 - The portfolio is the place for personality; the resume is not. Source: CRS, 19
 - Results follow one formula: what was achieved, how it was measured, what was done. Source: CRS, 31
 - Each case includes one real difficulty and how it was resolved, for the interview that follows.
@@ -99,7 +99,7 @@ Built-in critique pass, 2026-12-22. "Confirmed" means a named source says it, no
 
 **The dangerous subset** — statements that drive design decisions but rest on `[?]`:
 
-1. `[?]` A portfolio's first screen is scanned like a resume. Decision it drives: title, skills, city and work format at the top.
+1. `[?]` A portfolio's first screen is scanned like a resume. Decision it drives: title, skills, country and work format at the top.
 2. `[?]` An acquaintance needs the same words as a recruiter. Decision it drives: one summary for both.
 3. `[?]` Reviewers in Poland and the EU behave like the surveyed group. Decision it drives: everything taken from UXF.
 

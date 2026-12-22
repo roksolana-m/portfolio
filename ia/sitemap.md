@@ -9,7 +9,7 @@ Job numbers refer to `people/jtbd.md`.
 
 | Entity | Fields and parts it contains | Which job produces it (`jtbd.md` reference) | Related to |
 |---|---|---|---|
-| Person | name, title, one-sentence summary, skills, city, work format, languages, past experience tied to the role | 1, S1 | Cases, Contact |
+| Person | name, title, one-sentence summary, skills, country, work format, languages, past experience tied to the role | 1, S1 | Cases, Contact |
 | Case | outcome sentence, client, product type, role, period, status, link to the live result | main, 1, 2 | Person, Decisions |
 | Decision | the decision as a heading, why, what was rejected, what changed | 2 | Case, Evidence |
 | Evidence | research, diagram, wireframe, before/after, measurement; source and date | 3, E1 | Decision |
