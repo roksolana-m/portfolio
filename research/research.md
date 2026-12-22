@@ -106,44 +106,54 @@ Phone evidence: `screens/<name>-mobile.jpg`.
 
 ## BENCHMARK
 
-One dimension, studied **across categories**. The matrix surfaces it — the axis where every
-competitor is weak, or where the whole market converges. The human confirms or substitutes the
-dimension before scoring starts.
+**Dimension:** how quickly the reasoning is visible to someone who only scrolls. After a first pass,
+can they say what was decided, why, and what changed?
 
-**Dimension:** `[?]`
-**Why this one (evidence from the matrix):** `[?]`
+**Why this one (evidence from the matrix):** 64% of surveyed reviewers call a clear explanation of
+thinking, decisions and iterations the mark of a strong case, and 65% give a portfolio under four
+minutes at first ([UXfolio 2026](https://blog.uxfol.io/how-hiring-managers-review-ux-portfolios/)).
+Five of the six cases measured above run 1295–1479 words, so the reasoning is there but slow to reach.
 
-### Criteria — 6 to 8, each scored 1–5
-
-Each criterion is written so two people would score it the same way. "Feels trustworthy" is not
-a criterion; "the seller's identity is verified before the first message" is.
+### Criteria — 7, each scored 1–5
 
 | # | Criterion | What a 1 looks like | What a 5 looks like |
 |---|---|---|---|
-| 1 | `[?]` | `[?]` | `[?]` |
-| 2 | `[?]` | `[?]` | `[?]` |
-| 3 | `[?]` | `[?]` | `[?]` |
-| 4 | `[?]` | `[?]` | `[?]` |
-| 5 | `[?]` | `[?]` | `[?]` |
-| 6 | `[?]` | `[?]` | `[?]` |
+| 1 | Outcome on the first screen | only a topic or product name | a sentence says what changed and for whom |
+| 2 | Headings alone tell the story | nouns or stage names | every heading is a decision or a finding |
+| 3 | Evidence sits next to the claim | text only | each claim has a visual directly beside it |
+| 4 | Rejected options are visible | only the final answer | alternatives named, with the reason for rejecting |
+| 5 | The reason has a source | "we decided" | a test, number or user need is linked to the decision |
+| 6 | Length of the whole page | over 5000 words | under 700 words |
+| 7 | Motion explains and obeys the reader | content waits for an animation | the reader drives it; 3 means no motion |
 
-### Scoring — 4 to 5 products, from any category
+### Scoring — 5 products, 4 from outside the category
 
-Crossing categories is the point: the best solution to this dimension is usually not in this
-market. **At least two of the scored products must come from outside the product's own
-category.**
+Scored by the agent from the captured pages; a judgement against the criteria, not a user test.
 
-| Product | Category | 1 | 2 | 3 | 4 | 5 | 6 | Total | Source |
-|---|---|---|---|---|---|---|---|---|---|
-| `[?]` | `[?]` | `[?]` | | | | | | `[?]` | `[?]` |
+| Product | Category | 1 | 2 | 3 | 4 | 5 | 6 | 7 | Total | Source |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [GOV.UK Design System, Radios](https://design-system.service.gov.uk/components/radios/) | public-service documentation | 3 | 4 | 5 | 4 | 5 | 3 | 3 | **27** | `screens/bench-govuk.jpg`, `screens/bench-govuk-mid.jpg` |
+| [Chofi Chang, ADDX](https://www.chofichang.com/addx) | portfolio | 4 | 5 | 4 | 3 | 3 | 5 | 2 | **26** | `screens/chofi-chang-case.jpg`, `screens/chofi-chang-case-mid.jpg` |
+| [Red Blob Games, A*](https://www.redblobgames.com/pathfinding/a-star/introduction.html) | interactive tutorial | 4 | 2 | 5 | 4 | 3 | 2 | 5 | **25** | `screens/bench-red-blob.jpg`, `screens/bench-red-blob-mid.jpg` |
+| [Stripe, payments APIs: the first 10 years](https://stripe.com/blog/payment-api-design) | engineering blog | 2 | 2 | 4 | 5 | 4 | 1 | 3 | **21** | `screens/bench-stripe.jpg`, `screens/bench-stripe-mid.jpg` |
+| [Bartosz Ciechanowski, Mechanical Watch](https://ciechanow.ski/mechanical-watch/) | visual explainer | 3 | 1 | 5 | 1 | 3 | 1 | 5 | **19** | `screens/bench-ciechanowski.jpg`, `screens/bench-ciechanowski-mid.jpg` |
+
+What the scores stand on: GOV.UK has a "When not to use this component" section and cites its own user
+testing. Chofi Chang's case is 587 words, but a block was still empty 1.5 s after scrolling to it.
+Red Blob lets the reader move the start and end points. Stripe walks through the abstractions it
+outgrew, in 5552 words. Ciechanowski's diagrams have sliders, across 8116 words.
 
 **Three mechanics worth carrying into the MVP:**
 
-1. `[?]` — from `[?]`, because `[?]`
-2. `[?]`
-3. `[?]`
+1. **Decision block:** the heading is the decision; under it why, what was rejected, what changed.
+   From GOV.UK and Stripe, because it puts the reasoning where a scroller looks.
+2. **Diagram the reader drives:** a before/after slider or a step control, complete and readable
+   without touching it. From Red Blob and Ciechanowski, because motion then explains and never blocks.
+3. **Outcome first, short body:** one sentence on what changed, then under about 700 words. From Chofi
+   Chang, because first looks are short.
 
-**One that will not work here:** `[?]` — because `[?]`
+**One that will not work here:** the long continuous explainer (Ciechanowski, 8116 words). It
+rewards a reader who came to learn; a reviewer came to decide.
 
 ---
 

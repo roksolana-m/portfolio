@@ -82,3 +82,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** `CLAUDE.md` Brief, "many diagrams and research visuals, animated". The UXfolio 2026 survey reports 35% of reviewers stop at heavy animation: https://blog.uxfol.io/how-hiring-managers-review-ux-portfolios/
 **Option:** spec-update
 **Propagated:** `CLAUDE.md`
+
+## 2026-12-22 · gate
+
+**Decided:** benchmark dimension, how quickly the reasoning is visible to someone who only scrolls: "погоджую тему, про рішення в LM напишу пізніше"
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `research/research.md`, `index.html`
