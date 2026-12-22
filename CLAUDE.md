@@ -143,7 +143,16 @@ consistency and the ability to take work from brief to live site.
 
 ### Research
 <!-- phase 2 · chosen interaction pattern · the three MVP mechanics · benchmark dimension · top three open questions · paths to research/ -->
-`[?]`
+- **Pattern:** Layers. Outcome and key decisions on top, evidence opens on demand; one or two
+  reader-driven diagrams per case. Fallback: step cards, if the site is opened mostly on phones.
+- **MVP mechanics:** decision block (decision as heading, then why, rejected, changed) · diagram the
+  reader drives, complete without touching it · outcome first, body under about 700 words.
+- **Benchmark dimension:** how quickly the reasoning is visible to someone who only scrolls.
+- **Survey facts that bind the design** (UXfolio 2026): 65% give under 4 minutes at first, 5 of 8
+  interviewees review on phones, 35% stop at heavy animation, 71% want 3–4 cases.
+- **Open:** `[?]` key LM decisions and what was rejected · `[?]` LM outcome evidence · `[?]` how
+  prominent the previous career should be.
+- Paths: `research/research.md`, `research/research.html`, `research/screens/`
 
 ### People
 <!-- phase 2 · primary persona and why · main job in "when / I want / so that" form · top-3 MVP jobs · paths to people/ -->

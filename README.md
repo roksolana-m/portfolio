@@ -28,7 +28,9 @@ clients. Full brief, success criteria and open `[?]` questions → `CLAUDE.md`
 ## Research
 
 <!-- phase 2 · competitors, benchmark, patterns -->
-`[?]` → `research/research.html`
+Eleven portfolios and platforms compared and measured, five benchmarks scored on how visible the
+reasoning is. The decision: cases are built in layers → [research page](research/research.html),
+source in `research/research.md`, captures in `research/screens/`
 
 ## People
 

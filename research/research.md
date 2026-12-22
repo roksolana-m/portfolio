@@ -38,7 +38,7 @@ decision-makers and 8 interviews. UXfolio sells portfolio software, so its numbe
 |---|---|---|
 | [Adham Dannaway](https://www.adhamdannaway.com) | liked by the owner | two roles explained by one image |
 | [Rauno Freiberg](https://rauno.me) | craft shown through motion | short, single-purpose interaction demos |
-| [Chofi Chang](https://chofichang.com/) | senior designer, replaces Simon Pan (site down) | headings that state the decision |
+| [Chofi Chang](https://chofichang.com/) | senior designer, replaces Simon Pan (site down 2026-12-22) | headings that state the decision |
 
 ### Comparison matrix
 
@@ -159,37 +159,40 @@ rewards a reader who came to learn; a reviewer came to decide.
 
 ## PATTERNS
 
-**The key interaction problem of this product, in one sentence** (derived from the brief, not
-invented): `[?]`
-
-**Five principled patterns — not five variations of one approach.** Two patterns that differ
-only in layout are one pattern.
+**The key interaction problem, in one sentence:** a reviewer with a few minutes has to grasp the
+decisions without reading, and a reader who stays has to be able to check them.
 
 | # | Pattern | How it works | Where it is used in the wild | When it fits | When it breaks |
 |---|---|---|---|---|---|
-| 1 | `[?]` | `[?]` | `[?]` | `[?]` | `[?]` |
-| 2 | `[?]` | | | | |
-| 3 | `[?]` | | | | |
-| 4 | `[?]` | | | | |
-| 5 | `[?]` | | | | |
+| 1 | Layers | outcome and key decisions on top, evidence opens on demand | [GOV.UK Design System](https://design-system.service.gov.uk/components/radios/): guidance first, detail below | mixed readers: scanners and checkers | evidence hidden so deep that nobody notices it |
+| 2 | Scroll story | scenes change as the page scrolls | [The Pudding](https://pudding.cool/2017/03/film-dialogue/): the chart stays while text moves | one linear story with strong data | heavy pages, phones, readers who jump around |
+| 3 | Interactive model | the reader changes inputs and sees the result | [Red Blob Games](https://www.redblobgames.com/pathfinding/a-star/introduction.html) | a decision with clear variables | decisions about tone, trust or priorities |
+| 4 | Step cards | one screen, one thought, move forward | [Shelby Kho](https://shelbykho.com/moneytank): stepped "From principle to screen", `screens/shelby-kho-case-mid.jpg` | phones, short sequences | comparing things or seeing the whole |
+| 5 | Question index | the reader picks a question and gets answers from every case | searchable help centres `[?] unverified` as a portfolio pattern | many cases, interviews | two cases: too little to search |
 
-- **Chosen:** `[?]` — three reasons grounded in `CLAUDE.md`: `[?]`
-- **Second choice, under this condition:** `[?]`
-- **Disqualified:** `[?]` — because `[?]`
+- **Chosen:** 1, Layers. Confirmed by the owner on 2026-12-22. Three reasons from `CLAUDE.md`: it serves the
+  30-second hook and the wish for many research visuals at once; it stays light, as the motion decision
+  requires; it is realistic by 2027-01-31 and new cases reuse the same structure.
+- **Borrowed from 3:** one or two reader-driven diagrams per case.
+- **Second choice, under this condition:** 4, Step cards, if the site turns out to be opened mostly on phones.
+- **Disqualified:** 2, Scroll story, because it contradicts the decision against scroll hijacking and heavy pages.
 
 ---
 
 ## CONCLUSIONS
 
-One entry per gap: the hypothesis, and the section above it follows from.
-
 | Gap | Hypothesis | Follows from |
 |---|---|---|
-| `[?]` | `[?]` | `[?]` |
+| Five of six cases hide the reasoning in 1295–1479 words | decision headings plus a short body let a scroller retell the case | COMPETITORS, case pages; BENCHMARK, mechanics 1 and 3 |
+| Entrance animation delays the first screen to about 5 s on two sites | a first screen readable at once makes a better hook than a reveal | COMPETITORS, first screen |
+| Phone versions are missing or discouraged on two of eight sites | an equal phone version is an advantage, not a formality | COMPETITORS, first screen; 5 of 8 interviewees review on phones, UXfolio 2026 |
+| Reviewers prefer 3–4 cases (71%, UXfolio 2026), launch has two | two deep cases can start; a third should follow soon | COMPETITORS; `CLAUDE.md` Brief |
+| Reviewers all notice AI in portfolios (UXfolio 2026) | naming where AI helped and what was decided by hand builds trust | the same survey; the portfolio case is built with Claude Code |
 
 **Numbered hypotheses for later phases to test:**
 
-1. `[?]`
-2. `[?]`
-
-<!-- /dsf:users appends a "Re-research after personas" subsection here; do not pre-create it -->
+1. `[?]` After 30 seconds on the home page a stranger can say what she does and name one strong point.
+2. `[?]` After scrolling a case without reading, a stranger can retell at least two decisions.
+3. `[?]` Readers open at least one evidence layer; if not, evidence is hidden too deep.
+4. `[?]` The first visit is often on a phone, the careful read on a computer.
+5. `[?]` A career change stated in the opening line reads as a strength, as on Matt Fredette's site.

@@ -89,3 +89,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** nothing
 **Option:** n/a
 **Propagated:** `research/research.md`, `index.html`
+
+## 2026-12-22 · gate
+
+**Decided:** case pattern: "обираю шари, погоджую". Layers, with one or two reader-driven diagrams per case; step cards as the fallback.
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `research/research.md`, `CLAUDE.md`
