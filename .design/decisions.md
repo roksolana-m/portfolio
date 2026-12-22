@@ -54,3 +54,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** nothing
 **Option:** n/a
 **Propagated:** `CLAUDE.md`, `README.md`, `index.html`
+
+## 2026-12-22 · gate
+
+**Decided:** phase 1 sign-off: "ок", in reply to the brief and the stated next steps (write it, scaffold, close phase 1, start research)
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `.design/checklists/results/phase-1.md`, `index.html`, tag `phase-1-brief`
