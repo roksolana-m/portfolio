@@ -124,3 +124,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** `people/jtbd.md`, matrix row 1: "first screen with title, skills, city, work format"
 **Option:** spec-update
 **Propagated:** `people/jtbd.md`, `people/personas.md`, `people/personas.html`, `ia/sitemap.md`
+
+## 2026-12-22 · gate
+
+**Decided:** sitemap, Home and two cases, About as a part of Home, RISO and Gryga left out: "Екрани погоджую, про мене варіант б, рісо і грига - без них"
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `ia/sitemap.md`
