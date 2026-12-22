@@ -1,7 +1,7 @@
 # Phase 0 — Init · check results
 
 Checked: 2026-12-22 · Checklist: `.design/checklists/phase-0-init.md`
-Result: **fail** — 11 pass · 0 fail · 1 human · 12 of 12 items (waiting for the owner's confirmation)
+Result: **pass** — 12 pass · 0 fail · 0 human · 12 of 12 items
 
 | # | Item | Verdict | Evidence |
 |---|---|---|---|
@@ -16,7 +16,7 @@ Result: **fail** — 11 pass · 0 fail · 1 human · 12 of 12 items (waiting for
 | 9 | `CLAUDE.md` Toolbox filled, context blocks still `[?]` | pass | `CLAUDE.md` → Toolbox, 7 lines |
 | 10 | `README.md` from the template with the page link | pass | `README.md` |
 | 11 | First commit made and pushed | pass | `c69ad8f` on `origin/main` |
-| 12 | Designer was handed the page, its purpose and the first move | human | the owner confirms in chat |
+| 12 | Designer was handed the page, its purpose and the first move | pass | link, purpose and first move given in chat; confirmed by the human, 2026-12-22 |
 
 ## Open
-- Item 12 — the owner's confirmation closes the phase and creates the tag.
+- none

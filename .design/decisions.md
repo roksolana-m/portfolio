@@ -40,3 +40,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** nothing
 **Option:** n/a
 **Propagated:** `.design/memory/toolbox.md`, `CLAUDE.md`, `README.md`, `index.html`, `.mcp.json`, `.claude/settings.json`
+
+## 2026-12-22 · gate
+
+**Decided:** phase 0 sign-off: "фаза 0 готова"
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `.design/checklists/results/phase-0.md`, `index.html`, tag `phase-0-init`

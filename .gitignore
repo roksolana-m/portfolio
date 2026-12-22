@@ -32,3 +32,6 @@ yarn-error.log*
 
 # Playwright MCP output
 .playwright-mcp/
+
+# Private source material, never published
+CV/
