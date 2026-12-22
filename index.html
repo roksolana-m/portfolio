@@ -3150,7 +3150,15 @@
     "primaryPersona": "",
     "mainJob": "",
     "chosenDirection": "",
-    "toolbox": []
+    "toolbox": [
+      { "tool": "Playwright MCP", "status": "active" },
+      { "tool": "Refero MCP", "status": "fallback" },
+      { "tool": "impeccable", "status": "active" },
+      { "tool": "brainstorming skill", "status": "fallback" },
+      { "tool": "Gemini image generation", "status": "fallback" },
+      { "tool": "Solar icons", "status": "fallback" },
+      { "tool": "GitHub + Pages", "status": "active" }
+    ]
   },
   "phases": [
     {
@@ -3161,8 +3169,8 @@
       "commands": ["/dsf:init"],
       "tag": "phase-0-init",
       "tagged": false,
-      "criteria": { "total": 12, "passed": [], "failed": [], "checkedAt": "" },
-      "steps": { "total": 9, "done": [], "current": "" },
+      "criteria": { "total": 12, "passed": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "failed": [], "checkedAt": "2026-12-22" },
+      "steps": { "total": 9, "done": ["init.1", "init.2", "init.3", "init.4", "init.5", "init.6", "init.7", "init.8", "init.9"], "current": "" },
       "artifacts": [
         { "path": ".design/memory/toolbox.md", "label": "Your tool choices and the fallback for each", "exists": false, "link": false },
         { "path": "index.html", "label": "This dashboard", "exists": false, "link": true }
