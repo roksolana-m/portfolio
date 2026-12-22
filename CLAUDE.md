@@ -117,8 +117,10 @@ consistency and the ability to take work from brief to live site.
 - **Content at launch:** two cases, LM Accounting Services (all design work hers) and this portfolio
   itself. Others are added when finished.
 - **Requirement, 30 seconds:** the site must hook within the first 30 seconds.
-- **Requirement, evidence:** many diagrams and research visuals, animated. The hook comes first and
-  the depth sits below it. Diagrams are planned in phases 3–4 and animated in phase 9.
+- **Requirement, evidence:** many diagrams and research visuals. The hook comes first and the depth
+  sits below it. Motion is explanatory only: a diagram builds once, briefly, when reached, to show the
+  logic of a decision. No preloaders, no endless motion, no scroll hijacking, no heavy pages.
+  Diagrams are planned in phases 3–4 and animated in phase 9.
 - **Constraints:** live by 2027-01-31, with one case if two do not fit. No domain yet, so it starts on
   a free address. The repo is public: private sources stay in the ignored `CV/` and `materials/`.
 - **Out of scope for v1:** CV file and phone number on the site, "coming soon" cards, blog, other languages.

@@ -1,0 +1,185 @@
+# Research
+
+Four sections, nothing else: **COMPETITORS · BENCHMARK · PATTERNS · CONCLUSIONS**.
+Every factual claim carries a link or a screenshot path. No source: `[?] unverified` plus the hypothesis.
+
+**How it was measured.** Collected 2026-12-22 with Playwright, one run per page, headless Chrome at
+1440×900 and an iPhone 13 profile. "Readable at N s" is the first check (1, 2, 3, 5 or 8 s) where the
+first-screen text is visible. One run on one connection is an indication, not a benchmark.
+
+**The hiring survey** cited below is [UXfolio, State of UX Portfolios 2026](https://blog.uxfol.io/how-hiring-managers-review-ux-portfolios/): 100+ hiring
+decision-makers and 8 interviews. UXfolio sells portfolio software, so its numbers may lean its way.
+
+---
+
+## COMPETITORS
+
+### Hard — same product, same audience, same market
+
+| Product | Why it belongs here | What specifically to learn from it |
+|---|---|---|
+| [Lola Jiang](https://lolajiang.com/index.html) | product designer's portfolio, liked by the owner | how a case is told through challenges |
+| [David Bornfriend](https://davidbornfriend.com) | designer's portfolio, liked by the owner | restraint, and what an entrance animation costs |
+| [Matt Fredette](https://www.mattfredette.com/) | came to design from another field, [Designlab graduate list](https://designlab.com/blog/10-ux-ui-design-portfolios) | how past experience becomes the opening line |
+| [Juliann Mapletoft](https://www.juliannmapletoft.com/) | early-career portfolio, same list | work visible on the first screen |
+| [Shelby Kho](https://shelbykho.com/) | early-career portfolio, same list | how character and diagrams carry a case |
+
+### Soft — different product, same underlying job
+
+| Product | Why it belongs here | What specifically to learn from it |
+|---|---|---|
+| LinkedIn | where a recruiter checks a person first `[?] unverified` | what is visible without an account |
+| Behance | the default place for design work without a site | why reviewers distrust it for UX |
+| Notion portfolio | the fastest way to publish cases | what simplicity wins and loses |
+
+### Aspirational — international benchmarks in the category
+
+| Product | Why it belongs here | What specifically to learn from it |
+|---|---|---|
+| [Adham Dannaway](https://www.adhamdannaway.com) | liked by the owner | two roles explained by one image |
+| [Rauno Freiberg](https://rauno.me) | craft shown through motion | short, single-purpose interaction demos |
+| [Chofi Chang](https://chofichang.com/) | senior designer, replaces Simon Pan (site down) | headings that state the decision |
+
+### Comparison matrix
+
+"Monetization" for a portfolio means what the visitor is asked to do.
+
+| Product | Audience | Product core | Key mechanic | Trust | Monetization | Source |
+|---|---|---|---|---|---|---|
+| Lola Jiang | senior product roles | 4 cases, 3 behind a password | long case split by challenges, side index | named products, numbers on cards | email, LinkedIn, paid coaching | `screens/lola-jiang-home.jpg`, `screens/lola-jiang-case.jpg` |
+| David Bornfriend | consumer and B2B product teams | one-page profile; no case text found on the home page | large type, slow reveal | Apple Pay named as current work | email, resume | `screens/david-bornfriend-home.jpg` |
+| Matt Fredette | teams hiring web and UX designers | 4 cases | statement headings, prototype link | role, duration, interviews in the case | resume, LinkedIn | `screens/matt-fredette-home.jpg`, `screens/matt-fredette-case.jpg` |
+| Juliann Mapletoft | UI/UX hiring | 4 cases | process told by course stages | timeline, tools, role up front | "Let's connect" | `screens/juliann-mapletoft-home.jpg`, `screens/juliann-mapletoft-case.jpg` |
+| Shelby Kho | product design roles in the US | 3 featured cases in a drawn desk | interactive scene, step diagram in the case | interview counts, design awards | contact, "open to design roles" | `screens/shelby-kho-home.jpg`, `screens/shelby-kho-case-mid.jpg` |
+| LinkedIn | recruiters | CV as a profile | `access restricted`: sign-up wall without an account | `access restricted` | `access restricted` | [profile URL redirected to sign-up](https://www.linkedin.com/in/juliannmapletoft) |
+| Behance | visual designers | gallery of long images | `[no screenshot]`: automated access refused | weak for UX: [reviewers want explained thinking](https://blog.uxfol.io/ux-case-studies) | `[?] unverified` | article link |
+| Notion portfolio | designers who need speed | template pages | documents and cards | template look; [seen as less polished](https://uxplanet.org/tionhow-to-choose-the-best-portfolio-platform-415e674abbd4) | links and email | `screens/notion-templates.jpg` |
+| Adham Dannaway | product and front-end teams | cases, blog, book | split portrait: designer and coder | dated work, published book | contact page | `screens/adham-dannaway-home.jpg`, `screens/adham-dannaway-case.jpg` |
+| Rauno Freiberg | people who value craft | library of small demos | horizontal canvas, 68 videos on the craft page | Vercel named | email, course | `screens/rauno-freiberg-home.jpg`, `screens/rauno-freiberg-craft.jpg` |
+| Chofi Chang | product teams | 6 selected works plus playground | headings state the decision | role, scope, problem list before the redesign | "Get in touch", open to work | `screens/chofi-chang-home.jpg`, `screens/chofi-chang-case.jpg` |
+
+### First screen, measured
+
+| Product | Readable at | Data, 8 s | On a phone |
+|---|---|---|---|
+| Matt Fredette | 1 s | 4.2 MB | fits |
+| Juliann Mapletoft | 1 s | 3.2 MB | fits |
+| Lola Jiang | 1 s | 5.2 MB | desktop layout shrunk to 980 px, text too small to read |
+| Rauno Freiberg | 2 s | 1.2 MB | fits; horizontal canvas |
+| Adham Dannaway | intro 5 s | 1.4 MB | fits, work on the first screen |
+| Shelby Kho | name 1 s, scene 5 s | 3.5 MB | asks to switch to a bigger screen first |
+| David Bornfriend | 5 s | 0.1 MB | fits; text still blurred at 5 s |
+| Chofi Chang | 5 s | 2.2 MB | fits |
+
+Phone evidence: `screens/<name>-mobile.jpg`.
+
+### Case pages, measured
+
+| Case | Words | Page height at 1440 | Headings |
+|---|---|---|---|
+| [Lola Jiang, Teambition](https://lolajiang.com/teambition.html) | 1469 | 16 672 px | mixed: "How to Convince CEO" |
+| [Matt Fredette, Anchor](https://www.mattfredette.com/anchor) | 1405 | 16 075 px | statements: "Turning Pain Points into Features" |
+| [Juliann Mapletoft, Cooklet](https://www.juliannmapletoft.com/cooklet) | 1295 | 15 890 px | stages: "Empathize", "Define", "Ideate" |
+| [Shelby Kho, MoneyTank](https://shelbykho.com/moneytank) | 1356 | 15 910 px | questions: "Why a Fish Tank?" |
+| [Adham Dannaway, design system](https://www.adhamdannaway.com/portfolio/creating-a-lean-design-system) | 1479 | 14 669 px | statements: "Use it or lose it" |
+| [Chofi Chang, ADDX](https://www.chofichang.com/addx) | 587 | 11 947 px | decisions: "Show enough before sign-up" |
+
+**Three shared market patterns**
+
+1. The first screen says who the person is in one or two sentences. Evidence: `screens/matt-fredette-home.jpg`, `screens/chofi-chang-home.jpg`
+2. A case opens with role and timeline facts. Evidence: `screens/matt-fredette-case.jpg`, `screens/juliann-mapletoft-case.jpg`, `screens/shelby-kho-case.jpg`
+3. Cases are long: five of six run 1295–1479 words and about 15–17 thousand pixels. Evidence: the table above
+
+**Three real differences**
+
+1. Headings: course stages (Juliann Mapletoft) against decisions (Chofi Chang). Evidence: the table above
+2. First screen: readable at once (Matt Fredette) against revealed over 5 s (David Bornfriend, Chofi Chang). Evidence: the table above
+3. Phone: designed for it (Adham Dannaway) against not adapted (Lola Jiang) or discouraged (Shelby Kho). Evidence: `screens/adham-dannaway-mobile.jpg`, `screens/lola-jiang-mobile.jpg`, `screens/shelby-kho-mobile.jpg`
+
+**Three open questions** only the product owner can answer:
+
+1. `[?]` Which decisions in LM Accounting changed the result, and what was rejected?
+2. `[?]` Is there evidence of an outcome for LM besides Lighthouse: enquiries, a client quote?
+3. `[?]` How prominent should the previous career be: the opening line or the About page?
+
+---
+
+## BENCHMARK
+
+One dimension, studied **across categories**. The matrix surfaces it — the axis where every
+competitor is weak, or where the whole market converges. The human confirms or substitutes the
+dimension before scoring starts.
+
+**Dimension:** `[?]`
+**Why this one (evidence from the matrix):** `[?]`
+
+### Criteria — 6 to 8, each scored 1–5
+
+Each criterion is written so two people would score it the same way. "Feels trustworthy" is not
+a criterion; "the seller's identity is verified before the first message" is.
+
+| # | Criterion | What a 1 looks like | What a 5 looks like |
+|---|---|---|---|
+| 1 | `[?]` | `[?]` | `[?]` |
+| 2 | `[?]` | `[?]` | `[?]` |
+| 3 | `[?]` | `[?]` | `[?]` |
+| 4 | `[?]` | `[?]` | `[?]` |
+| 5 | `[?]` | `[?]` | `[?]` |
+| 6 | `[?]` | `[?]` | `[?]` |
+
+### Scoring — 4 to 5 products, from any category
+
+Crossing categories is the point: the best solution to this dimension is usually not in this
+market. **At least two of the scored products must come from outside the product's own
+category.**
+
+| Product | Category | 1 | 2 | 3 | 4 | 5 | 6 | Total | Source |
+|---|---|---|---|---|---|---|---|---|---|
+| `[?]` | `[?]` | `[?]` | | | | | | `[?]` | `[?]` |
+
+**Three mechanics worth carrying into the MVP:**
+
+1. `[?]` — from `[?]`, because `[?]`
+2. `[?]`
+3. `[?]`
+
+**One that will not work here:** `[?]` — because `[?]`
+
+---
+
+## PATTERNS
+
+**The key interaction problem of this product, in one sentence** (derived from the brief, not
+invented): `[?]`
+
+**Five principled patterns — not five variations of one approach.** Two patterns that differ
+only in layout are one pattern.
+
+| # | Pattern | How it works | Where it is used in the wild | When it fits | When it breaks |
+|---|---|---|---|---|---|
+| 1 | `[?]` | `[?]` | `[?]` | `[?]` | `[?]` |
+| 2 | `[?]` | | | | |
+| 3 | `[?]` | | | | |
+| 4 | `[?]` | | | | |
+| 5 | `[?]` | | | | |
+
+- **Chosen:** `[?]` — three reasons grounded in `CLAUDE.md`: `[?]`
+- **Second choice, under this condition:** `[?]`
+- **Disqualified:** `[?]` — because `[?]`
+
+---
+
+## CONCLUSIONS
+
+One entry per gap: the hypothesis, and the section above it follows from.
+
+| Gap | Hypothesis | Follows from |
+|---|---|---|
+| `[?]` | `[?]` | `[?]` |
+
+**Numbered hypotheses for later phases to test:**
+
+1. `[?]`
+2. `[?]`
+
+<!-- /dsf:users appends a "Re-research after personas" subsection here; do not pre-create it -->

@@ -61,3 +61,24 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** nothing
 **Option:** n/a
 **Propagated:** `.design/checklists/results/phase-1.md`, `index.html`, tag `phase-1-brief`
+
+## 2026-12-22 · gate
+
+**Decided:** competitor set: "ок, junior-портфоліо знайди сам". Hard: Lola Jiang, David Bornfriend, 2–3 junior portfolios to be found by the agent. Soft: LinkedIn, Behance, Notion portfolios. Aspirational: Adham Dannaway, Simon Pan, Rauno Freiberg.
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `.design/progress/phase-2.md`
+
+## 2026-12-22 · gate
+
+**Decided:** competitor set completed: "ок". Added Matt Fredette, Juliann Mapletoft, Shelby Kho; Simon Pan (site down) replaced by Chofi Chang.
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `research/research.md` (when assembled)
+
+## 2026-12-22 · contradiction
+
+**Decided:** explanatory motion only: "приймаю, мені теж не подобається коли сайт важкий"
+**Contradicts:** `CLAUDE.md` Brief, "many diagrams and research visuals, animated". The UXfolio 2026 survey reports 35% of reviewers stop at heavy animation: https://blog.uxfol.io/how-hiring-managers-review-ux-portfolios/
+**Option:** spec-update
+**Propagated:** `CLAUDE.md`
