@@ -156,7 +156,18 @@ consistency and the ability to take work from brief to live site.
 
 ### People
 <!-- phase 2 · primary persona and why · main job in "when / I want / so that" form · top-3 MVP jobs · paths to people/ -->
-`[?]`
+- **Primary: the Scanner.** A design lead or hiring manager with hundreds of links and one or two
+  minutes each. Convinced by visible decisions; lost by broken links, broken phone layout, heavy motion.
+- **Secondary:** the Messenger (recruiter or acquaintance, not a designer, matches her to a role and
+  passes her on) · the Checker (senior designer before the interview, up to 30 minutes, wants proof).
+- **Main job:** when I have a pile of links and a few minutes, I want to understand whether this person
+  thinks the way our role needs, so that I spend interview time only on people worth it.
+- **MVP jobs:** 1 decisions without reading · 2 match at a glance · 3 what stands behind it and what
+  was hers. Conditions: equal phone version, contacts that need no search.
+- **Cut from v1:** intro animation, skill bars, blog, contact form, case filter, playful widgets.
+- **Words to carry:** Figma, design system, components, wireframes, prototypes, responsive, developers.
+- **Still `[?]`:** whether the first screen is scanned like a resume; test with five people in phase 4.
+- Paths: `people/personas.md`, `people/jtbd.md`, `people/personas.html`
 
 ### Structure
 <!-- phase 3 · main flow · navigation model and tap depth to the main job · paths to ia/ -->

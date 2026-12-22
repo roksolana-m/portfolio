@@ -35,7 +35,9 @@ source in `research/research.md`, captures in `research/screens/`
 ## People
 
 <!-- phase 2 · personas and jobs -->
-`[?]` → `people/personas.html`
+Three readers of a portfolio, split by what they do with it: the Scanner (primary), the Messenger and
+the Checker. Eight jobs, a coverage matrix and the three the first version stands on →
+[people page](people/personas.html), sources in `people/personas.md` and `people/jtbd.md`
 
 ## Structure
 

@@ -12,3 +12,10 @@
 - users.1 · Inventory what the research says about people · 2026-12-22 18:47 · files: people/personas.md
 - users.2 · Personas · 2026-12-22 18:56 · files: people/personas.md, .design/decisions.md · gate: "ок, вакансії підбери сам"
 - users.3 · Jobs — when / I want / so that · 2026-12-22 18:57 · files: people/jtbd.md, people/personas.md, research/research.md
+- users.4 · The matrix — jobs × personas × features · 2026-12-22 19:10 · files: people/jtbd.md, .design/decisions.md · gate: "погоджую, завершуй фазу 2 і переходь до структури"
+- users.5 · Critique pass — confirmed / hypothesis / invented · 2026-12-22 19:10 · files: people/personas.md
+- users.6 · Targeted re-research · 2026-12-22 19:10 · files: research/research.md, people/personas.md
+- users.7 · people/personas.html · 2026-12-22 19:10 · files: people/personas.html, research/research.html
+- users.8 · Run the phase checklist · 2026-12-22 19:10 · files: —
+- users.9 · Living docs, dashboard, commit · 2026-12-22 19:10 · files: CLAUDE.md, README.md, index.html
+- users.10 · Sign-off · 2026-12-22 19:10 · files: —

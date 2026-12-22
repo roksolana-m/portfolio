@@ -68,6 +68,8 @@ Importance is 1–3 with its source. `[?]` means not known.
 
 Jobs 4 and 5 are conditions, not a core: the phone version and contacts must simply work.
 
+Confirmed by the owner on 2026-12-22, together with the cut list below.
+
 ## Cut candidates
 
 | Feature | Which job it was assumed to close | Why it closes nothing |

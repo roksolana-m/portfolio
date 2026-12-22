@@ -21,7 +21,7 @@ Sources used below:
 **Why primary:** everyone else comes after this look. If the Scanner closes the tab, nobody checks the case and nobody passes the link on. 65% spend under four minutes on a first visit (UXF).
 
 - **Context:** a design lead or hiring manager with hundreds of applications for one role; opens links one after another, sometimes on a phone while travelling. Source: UXF, "Step 1" and "The short version"
-- **Jobs:** decide quickly and without regret who gets a closer look. Source: UXF, "Your UX portfolio's journey". Looks for the person who fits this role; giving someone a chance is not what they are measured on. Source: CRS, 6
+- **Jobs:** decide quickly who gets a closer look. Source: UXF, "Your UX portfolio's journey". Looks for the person who fits this role; giving someone a chance is not what they are measured on. Source: CRS, 6
 - **Pains:** broken links, missing passwords, broken phone layouts, animation that hides the work, cases that all sound the same. Source: UXF, steps 1, 2 and 4; R, First screen, measured
 - **Trust triggers:**
   - Convinces: explained thinking and decisions (64%); a relevant project easy to pick, since 73% open the one closest to the role. Source: UXF, "The short version", "Step 3"
@@ -77,3 +77,44 @@ Sources used below:
 - Results follow one formula: what was achieved, how it was measured, what was done. Source: CRS, 31
 - Each case includes one real difficulty and how it was resolved, for the interview that follows.
 - The name, title and wording match the CV and LinkedIn, because she will be looked up.
+
+---
+
+## Self-critique — confirmed / hypothesis / invented
+
+Built-in critique pass, 2026-12-22. "Confirmed" means a named source says it, not that it was tested on this site.
+
+| Statement | Where it lives | confirmed / hypothesis / invented | Source or the gap |
+|---|---|---|---|
+| First look takes under four minutes for most | Scanner, why primary | confirmed | UXF, 65% |
+| Reviews happen on phones too | Scanner, context | confirmed | UXF, 5 of 8 interviews; no share is known |
+| Explained decisions convince | Scanner, trust | confirmed | UXF, 64%; VAC, Modivo |
+| "Without regret" in the Scanner's job | Scanner, jobs | invented | wording added by the agent; no source speaks of regret |
+| The first reader is often not a designer | Messenger, context | confirmed | NNG and CRS, two independent voices |
+| Portfolios are scanned in seconds like resumes | Messenger, trust | hypothesis | CRS, 24 is about resumes |
+| The recruiter and the acquaintance behave alike | Merged personas | hypothesis | only the recruiter is documented |
+| Up to 30 minutes on the shortlisted | Checker, context | confirmed | UXF, Step 5 |
+| A match matters more than potential | Checker, trust | hypothesis | CRS says so; individual managers in [Course Report](https://www.coursereport.com/blog/what-are-hiring-managers-looking-for-in-junior-ux-designers) say they give juniors a chance |
+| Career change is valued when tied to the role | Scanner, trust | confirmed | UXDI, CRS |
+
+**The dangerous subset** — statements that drive design decisions but rest on `[?]`:
+
+1. `[?]` A portfolio's first screen is scanned like a resume. Decision it drives: title, skills, city and work format at the top.
+2. `[?]` An acquaintance needs the same words as a recruiter. Decision it drives: one summary for both.
+3. `[?]` Reviewers in Poland and the EU behave like the surveyed group. Decision it drives: everything taken from UXF.
+
+**Three targeted questions**, and where the answer would be found:
+
+1. How do employers read a career change? Look in: hiring surveys. Answered below.
+2. Which words do junior vacancies use? Look in: job boards. Answered below on a small sample.
+3. Can a stranger say in 30 seconds what she does? Look in: a five-person test of the grey screens in phase 4.
+
+---
+
+## After re-research
+
+| What changed | Persona · block | Because of | `[?]` dropped? |
+|---|---|---|---|
+| Career change moved from hypothesis to a conditional strength | Scanner · trust | UXDI, 76% changed careers | yes, except as the very first line |
+| Matching words named | Messenger · jobs | VAC, four vacancies | partly, small sample |
+| "Without regret" marked as invented; the job reads "decide quickly who gets a closer look" | Scanner · jobs | self-critique | not applicable |

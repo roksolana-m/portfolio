@@ -103,3 +103,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** nothing
 **Option:** n/a
 **Propagated:** `people/personas.md`
+
+## 2026-12-22 · gate
+
+**Decided:** MVP core, decisions without reading, match at a glance, what stands behind it and what was hers. Cut: intro animation, skill bars, blog, contact form, case filter and search, playful widgets. "погоджую, завершуй фазу 2 і переходь до структури"
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `people/jtbd.md`, `CLAUDE.md`
