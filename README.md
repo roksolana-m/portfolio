@@ -3,7 +3,7 @@
 The portfolio site of a UI/UX designer: real projects that show thinking, consistency and the
 ability to take work from brief to live site. Made for recruiters and hiring managers.
 
-**Current phase:** 2 · Discover
+**Current phase:** 3 · Structure
 
 This repo **is** the design file. Research, structure, screens, copy, visual language, the
 design system and the handoff all live here as files. No Figma required.

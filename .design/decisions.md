@@ -110,3 +110,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** nothing
 **Option:** n/a
 **Propagated:** `people/jtbd.md`, `CLAUDE.md`
+
+## 2026-12-22 · gate
+
+**Decided:** phase 2 sign-off: "погоджую, завершуй фазу 2 і переходь до структури"
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `.design/checklists/results/phase-2.md`, `index.html`, tag `phase-2-discover`
