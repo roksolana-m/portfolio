@@ -96,3 +96,10 @@ One heading plus four fields per entry, nothing else:
 **Contradicts:** nothing
 **Option:** n/a
 **Propagated:** `research/research.md`, `CLAUDE.md`
+
+## 2026-12-22 · gate
+
+**Decided:** personas confirmed, Scanner primary, Messenger and Checker secondary; vacancies to be collected by the agent: "ок, вакансії підбери сам"
+**Contradicts:** nothing
+**Option:** n/a
+**Propagated:** `people/personas.md`

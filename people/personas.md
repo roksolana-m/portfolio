@@ -9,6 +9,9 @@ Sources used below:
 - **CRS**: a paid course webinar on resumes and interviews by a trainer with long experience in a large IT
   company. The owner's private copy, paraphrased here with slide numbers, not published. One expert's view,
   about hiring in general, not about designers
+- **UXDI**: [UX Design Institute, State of UX Hiring 2024](https://www.uxdesigninstitute.com/blog/your-guide-to-landing-ux-jobs/),
+  537 UX professionals; the publisher sells courses
+- **VAC**: the vacancy table in `research/research.md`, Re-research after personas
 - **R**: a named section of `research/research.md`
 
 ---
@@ -23,7 +26,7 @@ Sources used below:
 - **Trust triggers:**
   - Convinces: explained thinking and decisions (64%); a relevant project easy to pick, since 73% open the one closest to the role. Source: UXF, "The short version", "Step 3"
   - Scares off: a broken link (75% stop), low visual quality (55%), heavy animation (35%). Source: UXF, steps 1 and 2
-  - `[?]` A career change in the first line reads as a strength, not a risk. Hypothesis from Matt Fredette's opening; R, Hard competitors. CRS, 27 and 30 narrows it: people changing fields should lead with skills that match the role and mention the past only where it is relevant
+  - A career change tied to what the role needs. Source: UXDI; CRS, 27 and 30. `[?]` that it works as the very first line, as on Matt Fredette's site
 - **Quote:** "When reviewing 300 to 500 applicants, I may spend only one or two minutes on a portfolio. I open it, scroll through it very quickly, and form an immediate sense of the candidate's design ability and overall approach." Design director, UXF
 
 ## Persona 2 — The Messenger · secondary
@@ -61,8 +64,8 @@ Sources used below:
 
 ## What we do not know about people
 
-1. `[?]` How reviewers read a career change in a first design role: plus, neutral or risk.
-2. `[?]` Which words a recruiter matches for junior UI/UX roles. CRS, 12 confirms the matching, not the words; real vacancies will show them.
+1. Closed: career change is common (76%, UXDI) and valued when tied to the role. Still `[?]` how much of that holds outside the survey.
+2. `[?]` Which words a recruiter matches for junior UI/UX roles. Partly closed: Figma, working with developers, design systems, wireframes and prototypes lead in four vacancies (VAC). A sample of four is small.
 3. `[?]` What makes a senior designer take a junior without in-house experience, and how many cases are enough for that.
 4. `[?]` Whether reviewers in Poland and the EU behave like the surveyed group; the survey does not say where its respondents work in the part we read.
 5. `[?]` Whether judging differs so much between companies that no single answer exists. CRS, 4 says companies rarely teach how to evaluate, so it depends on the person.

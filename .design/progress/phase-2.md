@@ -10,3 +10,5 @@
 - research.8 · Living docs, dashboard, commit · 2026-12-22 18:47 · files: CLAUDE.md, README.md, index.html
 - research.9 · Sign-off · 2026-12-22 18:47 · files: —
 - users.1 · Inventory what the research says about people · 2026-12-22 18:47 · files: people/personas.md
+- users.2 · Personas · 2026-12-22 18:56 · files: people/personas.md, .design/decisions.md · gate: "ок, вакансії підбери сам"
+- users.3 · Jobs — when / I want / so that · 2026-12-22 18:57 · files: people/jtbd.md, people/personas.md, research/research.md

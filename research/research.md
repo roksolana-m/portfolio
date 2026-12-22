@@ -196,3 +196,35 @@ decisions without reading, and a reader who stays has to be able to check them.
 3. `[?]` Readers open at least one evidence layer; if not, evidence is hidden too deep.
 4. `[?]` The first visit is often on a phone, the careful read on a computer.
 5. `[?]` A career change stated in the opening line reads as a strength, as on Matt Fredette's site.
+
+### Re-research after personas
+
+Four real vacancies, read on 2026-12-22. A small sample: two large boards refused automated access,
+and the Kraków UX/UI list on [Just Join IT](https://justjoin.it/job-offers/krakow/ux) showed 28 offers and no junior one.
+
+| Vacancy | Work format | What it asks for |
+|---|---|---|
+| [Modivo Platform, junior UX/UI designer](https://justjoin.it/job-offer/modivo-platform-mlodszy-projektant-ux-ui-k-m--warszawa-ux) | hybrid, Warsaw, permanent | a portfolio that shows the process, not only the result; Figma components, variants, auto layout; design system basics; openness to feedback |
+| [Synchronized, junior UI/UX designer](https://djinni.co/jobs/524735-junior-ui-ux-designer/) | remote, worldwide, agency | 6+ months commercial; Figma, responsive layouts, Adobe; AI tools; English B1; works with senior designers; bonus: Claude or Codex with Figma |
+| [Capgemini, UX/UI intern with German](https://rocketjobs.pl/oferta-pracy/capgemini-intern-ux-ui-designer-with-german--poznan-design-ux-ui) | hybrid, Poznań, internship | student or recent graduate; responsive design; design systems; low-fi wireframes; English B2+, German B1 |
+| [Konexta, UI/UX designer](https://djinni.co/jobs/862911-ui-ux-designer/) | remote, 1.5 years | Figma, Adobe, brand guidelines, landing pages, portfolio; active Upwork account; English B1 |
+
+| Words a recruiter would match | In how many of the 4 |
+|---|---|
+| Figma | 4 |
+| Working with developers | 4 |
+| Portfolio, stated in the text | 3 |
+| Design system or components | 3 |
+| Wireframes and prototypes | 3 |
+| Responsive web | 2 |
+| Adobe tools | 2 |
+| AI tools | 1 |
+
+**Career change.** In the [UX Design Institute 2024 survey](https://www.uxdesigninstitute.com/blog/your-guide-to-landing-ux-jobs/)
+of 537 people, 76% of UX professionals came from another field, and hiring managers value transferable
+skills most when their relevance to the role is shown. It also says two or three projects are enough for
+an entry-level portfolio. The publisher sells UX courses.
+
+**What changed:** hypothesis 5 is supported, with a condition: the past must be tied to the role. The
+gap on case count is smaller than the UXfolio figure suggests: 3–4 is the general expectation, 2–3 is
+the entry-level one.
